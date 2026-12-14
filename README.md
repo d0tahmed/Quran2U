@@ -2,14 +2,17 @@
 
 # Quran2U
 
-**A free Quran companion for Android. No ads, no tracking.**
+**A free Quran app for Android. No ads, no tracking.**
 
 Read the whole mushaf, listen to sixteen reciters with Urdu or English
 tarjumah, learn Tajweed with a daily streak, listen to Stories of the Prophets
 with live subtitles, keep your prayers on time with the adhan, and get through
 Ramadan with Sehri and Iftar times and a khatm plan.
 
-### [Download the latest version](https://github.com/d0tahmed/Quran2U/releases/latest)
+### [Download Quran2U 5.0.1 for Android](https://github.com/d0tahmed/Quran2U/releases/latest)
+
+Free APK for 64-bit Android phones (Android 7.0 or newer) ·
+[What's new in 5.0.1](#whats-new-in-501)
 
 [Website](https://quran2uwebsite.vercel.app) ·
 [Report a problem](https://github.com/d0tahmed/Quran2U/issues) ·
@@ -22,6 +25,7 @@ Instagram: [@officialquran2u](https://www.instagram.com/officialquran2u/)
 ## Contents
 
 - [Install](#install)
+- [What's new in 5.0.1](#whats-new-in-501)
 - [The app at a glance](#the-app-at-a-glance)
 - [Read the Quran](#read-the-quran)
 - [Ask the Quran](#ask-the-quran)
@@ -54,7 +58,39 @@ Instagram: [@officialquran2u](https://www.instagram.com/officialquran2u/)
 2. Open it. If Android asks, allow installs from your browser or file manager.
 3. That's it. When a new version comes out, the app tells you.
 
-Quran2U is for 64-bit Android phones.
+Quran2U is for 64-bit Android phones running Android 7.0 or newer.
+Installing a new version over the old one keeps all your data.
+
+---
+
+## What's new in 5.0.1
+
+Smoother everywhere, tafseer at once, and new stories.
+
+- **Smoother everywhere.** The app runs at your screen's full refresh rate, up
+  to 120 Hz on phones that have it. Pages slide in and out, a back swipe
+  carries the page with your finger, and Home, Settings, Word Study and the
+  hadith books scroll smoothly.
+- **Tafseer at once.** Tafseer is fetched ahead and kept on your phone, and it
+  loads for every source, in English and Urdu, even for the longest surahs.
+- **Surahs open at once** from the copy on your phone, in Arabic with the
+  English or Urdu meaning, and the mushaf is ready soon after the app starts.
+- **New Stories of the Prophets.** Hamzah, the Lion of Allah; Bilal, the Voice
+  of the Adhan; and Prophet Dawud and Jalut, with a new topic, The Companions.
+  Subtitles follow the narrator word by word, timed again for every story.
+- **Your privacy, your choice.** Privacy and your data in Settings shows what
+  is saved and where, with Delete my data. Signing in with Google asks you
+  first, and the leaderboard is your own choice.
+- **Your progress is safe.** XP, streaks, badges and levels are kept through
+  every update, and come back when you sign in with Google after reinstalling.
+- **Support Quran2U** in Settings: help keep the app free and without ads.
+- **Instant announcements** from Quran2U. Turn them off in Settings.
+- **Gentler streak reminders**, full text everywhere with nothing cut off,
+  and Ahmed answers in words, with ayahs only when you ask about a topic or
+  for guidance.
+
+Every change is in the [release notes](https://github.com/d0tahmed/Quran2U/releases/tag/v5.0.1)
+and in the app under **Settings → What's new**.
 
 ---
 
@@ -78,16 +114,18 @@ or "follow my phone", is in Settings.
 
 ## Read the Quran
 
-- **The whole mushaf, built in.** All 604 pages, in three scripts: **Uthmani**,
-  **Indo-Pak** and colour-coded **Tajweed**. Pages turn instantly and work with
-  no internet at all.
+- **The whole mushaf, offline.** All 604 pages, in three scripts: **Uthmani**,
+  **Indo-Pak** and colour-coded **Tajweed**. Downloaded once from Quran
+  Foundation's Content Sync and kept current, then pages turn instantly with no
+  internet at all.
 - **Surah reader.** Read any surah ayah by ayah with its translation under it,
-  and play it from any ayah.
+  and play it from any ayah. Surahs open at once from the copy on your phone.
 - **More than 100 translations.** Choose any translation from Quran.com in
   Settings, or read in Arabic only. Translations you open are kept for offline
   reading.
 - **Tafseer.** Ibn Kathir and Ma'ariful Quran for every ayah. Pick a surah from
-  the Tafseer list and read it ayah by ayah.
+  the Tafseer list and read it ayah by ayah. It is fetched ahead and kept on
+  your phone, so it opens at once.
 - **Word Study.** Press and hold any word to see its three-letter root, other
   words from the same root, how often it appears (in Makkan and Medinan
   surahs), every ayah it appears in, and a short note from Tafsir Ibn Kathir.
@@ -117,8 +155,8 @@ the Read tab.
   half-remembered line. The words you searched for are highlighted.
 - **Go straight to an ayah.** Type `2:255` to open Ayat al-Kursi.
 - **English or Urdu meanings.** Switch at the top of the screen.
-- **Works offline.** Topic answers are built into the app. Searches you have
-  done before still work without internet.
+- **Works offline.** Topic answers are kept on the phone once the Quran text
+  is downloaded. Searches you have done before still work without internet.
 
 These answers are a starting point for reflection, not a fatwa. Always read
 the full passage and its tafseer.
@@ -192,12 +230,13 @@ Practise a little every day, and don't break the chain.
   a spinning 3D coin and confetti.
 - **A progress page** with a 12-week calendar, your best streak and your stats.
 - **Reminders that know your streak.** A nudge at the time you usually
-  practise, a heads-up in the evening if your streak is at risk, and a last
-  call before midnight. They stop as soon as you practise that day.
+  practise and a gentle nudge in the evening if you haven't practised yet,
+  with no countdowns. They stop as soon as you practise that day.
 - **A streak widget** for your home screen.
 - **The leaderboard.** See who earned the most XP this week and of all time,
-  with a podium for the top three. Anyone can look at it. To join it, sign in
-  with Google.
+  with a podium for the top three. Anyone can look at it. Joining is a choice:
+  sign in with Google, then tick it or tap Show me on the leaderboard. Leave
+  any time.
 
 ---
 
@@ -222,10 +261,15 @@ between, with the Arabic and its meaning on screen.
 | 8 | The Night Journey (Isra and Mi'raj) | The Revelation |
 | 9 | The Battle of Uhud | The Battles |
 | 10 | The Conquest of Makkah | The Battles |
+| 11 | Khalid ibn al-Walid, the Sword of Allah | The Battles |
+| 12 | Hamzah, the Lion of Allah | The Companions |
+| 13 | Bilal, the Voice of the Adhan | The Companions |
+| 14 | Prophet Dawud and Jalut | Prophets |
 
 **In the player**
 
-- **Live subtitles** that light up word by word as the story is told.
+- **Live subtitles** that light up word by word as the story is told, timed to
+  the narrator so a line never gets stuck on screen.
 - **Focus mode.** Tap the focus button at the top and everything goes away
   except the subtitles, on a dark screen. The screen is locked so nothing gets
   tapped by mistake. **Double tap anywhere to unlock.**
@@ -274,7 +318,8 @@ between, with the Arabic and its meaning on screen.
   the notification.
 - **Qibla compass.** Point your phone and turn until it lines up.
 - **Hijri date** on Home, next to today's date. If the moon was sighted a day
-  earlier or later where you live, adjust it by up to two days in Settings.
+  earlier or later where you live, adjust it by up to two days in Ramadan
+  settings.
 
 ---
 
@@ -282,14 +327,20 @@ between, with the Arabic and its meaning on screen.
 
 **Before Ramadan**, Home shows a countdown: the days to Ramadan, the dua
 *Allahumma balighna Ramadan* ("O Allah, let us reach Ramadan"), and a lock with
-the day Ramadan mode opens. You can hide the countdown in Settings.
+the day Ramadan mode opens. You can hide the countdown in Settings (Ramadan
+countdown).
 
-**Ramadan mode opens by itself 4 days before Ramadan**, so you have time to set
-your reading plan, and stays through Eid and the six fasts of Shawwal. There is
-nothing to switch on.
+**Ramadan mode opens by itself 4 days before Ramadan**, so there is time to set
+your reading plan, and stays through Eid and the six fasts of Shawwal. Then the
+countdown comes back for the next year. There is no switch to forget. If the
+moon was sighted a day earlier or later where you live, move the **Hijri date**
+in Settings and everything follows it.
 
-**A celebration** of lights, lanterns, a crescent and stars on the first day of
-Ramadan, and of lights, balloons and dates on Eid al-Fitr and Eid al-Adha.
+**A celebration** of string lights, lanterns, a crescent and stars fills the
+screen the first time you open the app on the first day of Ramadan, and of
+lights, balloons and dates on Eid al-Fitr and Eid al-Adha. Tap to skip, or tap
+the Mubarak card on Home to see it again that day. With reduced motion on, it
+is a still picture.
 
 **Every day of Ramadan**
 
@@ -298,8 +349,9 @@ Ramadan, and of lights, balloons and dates on Eid al-Fitr and Eid al-Adha.
 - **Notifications** when Sehri ends in 10 minutes, and at Iftar with the dua for
   breaking the fast. Each can be turned off.
 - **A 30-day timetable** of Sehri and Iftar for your location, and a
-  ready-made **post to share** on WhatsApp status and Instagram, with the whole
-  month's timings.
+  ready-made **post to share** (1080 × 1920, for WhatsApp status and Instagram):
+  a night sky with lanterns, the whole month's timings, and Quran2U with
+  where to get it.
 - **The prayer widget** says Sehri and Iftar instead of Fajr and Maghrib.
 - **A daily checklist**: the fast, the five prayers, taraweeh, Quran, dhikr and
   sadaqah, with a ring for the day and a 30-day calendar. A fast marked as
@@ -395,6 +447,7 @@ Every notification can be managed in Settings.
 | **New story** | When a new episode of Stories of the Prophets comes out |
 | **Ramadan** | Sehri ending in 10 minutes, Iftar, and the odd nights of the last ten |
 | **Update** | When a new version of the app is ready |
+| **Announcements** | News and reminders from Quran2U, the moment they're sent |
 
 ---
 
@@ -406,7 +459,7 @@ You don't need an account. Everything works as a guest.
 |---|---|
 | **Guest** | Use the whole app. Your progress stays on this phone. You can still look at the leaderboard. |
 | **Sign in with Quran.com** | Your bookmarks sync with your Quran.com account and the website. |
-| **Sign in with Google** | Joins the Tajweed leaderboard and keeps your streak, XP, levels and badges safe if you change phones. |
+| **Sign in with Google** | After you agree, keeps your streak, XP, levels and badges safe if you change phones. Joining the Tajweed leaderboard is a separate choice. |
 
 **You can use both.** Quran.com keeps your bookmarks, and Google keeps your
 Tajweed progress. Signing in to one never signs you out of the other.
@@ -425,10 +478,14 @@ Open Settings from your profile picture.
 - **Live highlighting** on or off.
 - **Adhan** for each prayer, and **daily reminder** time, with a test button.
 - **Tajweed:** daily goal, reminder time and your progress.
-- **Ramadan:** the countdown on Home (on or off), the Hijri date adjustment,
-  and, while Ramadan mode is on, its notifications.
+- **Ramadan mode:** Auto, On or Off, the Hijri date adjustment, and Ramadan
+  notifications.
 - **Downloads:** offline surahs, or download the entire Quran.
 - **Accounts:** Quran.com and Google sign-in, sync, and the leaderboard.
+- **Privacy and your data:** what is saved, where, and **Delete my data**.
+- **Announcements** on or off.
+- **Support Quran2U:** help keep the app free and without ads, from anywhere in
+  the world or within Pakistan, or by sharing it.
 - **What's new:** every change, from version 1.0.0 to today.
 - **Ahmed, the helper:** ask how to use anything in the app.
 - **Report a bug:** message us on Instagram.
@@ -450,6 +507,7 @@ Ask Ahmed from the card near the top of Home, or from Settings.
   Mulk" (he asks which reciter, and with tarjumah or not). Each change has an Undo.
 - **No fatwas.** For a ruling, ask a scholar you trust.
 - **Anything harmful is refused.**
+- **Report an answer** you think is wrong, right from the chat.
 - **Most answers come from the app itself**, instantly and offline.
 
 ---
@@ -458,7 +516,8 @@ Ask Ahmed from the card near the top of Home, or from Settings.
 
 | Works with no internet | Needs internet once |
 |---|---|
-| The whole mushaf (all three scripts) | Translations and tafseer (kept after the first time) |
+| The whole mushaf (all three scripts) | The Quran text itself, downloaded on first use and kept current |
+| Word Study counts and Learn Tajweed | Translations and tafseer (kept after the first time) |
 | Prayer times, adhan, Qibla and the widgets | Streaming a surah you haven't downloaded |
 | The six hadith books and Hisnul Muslim | Streaming a story you haven't saved |
 | Ask the Quran topics and past searches | Word audio in Tajweed lessons |
@@ -475,10 +534,13 @@ Ask Ahmed from the card near the top of Home, or from Settings.
 - **No ads, no analytics, no trackers.**
 - **Your location never leaves your phone.** It is only used to work out prayer
   times and the Qibla.
-- **Accounts are optional.** If you sign in with Google, the leaderboard shows
-  your name, XP, level and streak to other Quran2U users, and your Tajweed
-  progress is saved so you can get it back. Nothing else is stored. If you
-  don't sign in, nothing leaves your phone.
+- **Accounts are optional, and everything online is your choice.** Signing in
+  with Google asks you first, then saves your Tajweed progress so you can get
+  it back. Only if you also choose the leaderboard are your name, XP, level
+  and streak shown to other Quran2U users. Leave it any time.
+- **Privacy and your data** in Settings shows what is saved and where, and
+  **Delete my data** removes your backup and leaderboard rows and signs you
+  out. Read the full [privacy policy](https://quran2uwebsite.vercel.app/privacy).
 - **Quran.com sign-in** is used only to sync your bookmarks.
 - **Ahmed, the helper,** answers most questions on your phone. A question he
   can't answer there is sent to the Quran2U help service to be answered from
@@ -493,7 +555,7 @@ Ask Ahmed from the card near the top of Home, or from Settings.
 
 | Source | Used for |
 |---|---|
-| [Quran.com](https://quran.com) / [Quran Foundation](https://api-docs.quran.foundation/) | Quran text, mushaf pages, translations, tafseer, word-by-word meanings and audio, search, bookmark sync |
+| [Quran.com](https://quran.com) / [Quran Foundation](https://api-docs.quran.foundation/) | Quran data: Quran text, mushaf pages, translations, tafseer, word-by-word meanings and audio, search, bookmark sync, and the offline Quran text through Content Sync |
 | [EveryAyah](https://everyayah.com) | Ayah-by-ayah recitation, tarjumah audio, and the recited ayahs in stories |
 | [MP3Quran](https://mp3quran.net) | Full surah recitations |
 | [fawazahmed0/hadith-api](https://github.com/fawazahmed0/hadith-api) | The six books of hadith |
