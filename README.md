@@ -9,10 +9,10 @@ tarjumah, learn Tajweed with a daily streak, listen to Stories of the Prophets
 with live subtitles, keep your prayers on time with the adhan, and get through
 Ramadan with Sehri and Iftar times and a khatm plan.
 
-### [Download Quran2U 5.0.1 for Android](https://github.com/d0tahmed/Quran2U/releases/latest)
+### [Download Quran2U 5.0.2 for Android](https://github.com/d0tahmed/Quran2U/releases/latest)
 
 Free APK for 64-bit Android phones (Android 7.0 or newer) ·
-[What's new in 5.0.1](#whats-new-in-501)
+[What's new in 5.0.2](#whats-new-in-502)
 
 [Website](https://quran2uwebsite.vercel.app) ·
 [Report a problem](https://github.com/d0tahmed/Quran2U/issues) ·
@@ -25,7 +25,7 @@ Instagram: [@officialquran2u](https://www.instagram.com/officialquran2u/)
 ## Contents
 
 - [Install](#install)
-- [What's new in 5.0.1](#whats-new-in-501)
+- [What's new in 5.0.2](#whats-new-in-502)
 - [The app at a glance](#the-app-at-a-glance)
 - [Read the Quran](#read-the-quran)
 - [Ask the Quran](#ask-the-quran)
@@ -63,7 +63,26 @@ Installing a new version over the old one keeps all your data.
 
 ---
 
-## What's new in 5.0.1
+## What's new in 5.0.2
+
+Quran2U Membership, with a glowing button on Home.
+
+- **A glowing Membership button on Home.** Beside your profile picture sits a
+  floating button with the Patreon logo, wrapped in a soft glow of pink,
+  purple, red, gold and light, in light mode and dark mode. Tap it to see what
+  members get and to join on Patreon, all on one screen. It tucks away as you
+  scroll, and you can hide it for 30 days.
+- **Quran2U Membership** is also in Settings, under **Support Quran2U**.
+  Members can message the founder one to one, say what they need in the app,
+  and hear about new stories and features first.
+- **A membership, not a donation.** Nothing in the app is locked behind it.
+  Every feature stays free for everyone.
+- **Ahmed**, the Quran2U helper, can tell you about the membership and open
+  Support Quran2U for you.
+- **Privacy:** Patreon is listed in **Privacy and your data**. It opens in your
+  browser only if you tap Join, and Quran2U sends it nothing.
+
+### Also in 5.0.1
 
 Smoother everywhere, tafseer at once, and new stories.
 
@@ -89,7 +108,7 @@ Smoother everywhere, tafseer at once, and new stories.
   and Ahmed answers in words, with ayahs only when you ask about a topic or
   for guidance.
 
-Every change is in the [release notes](https://github.com/d0tahmed/Quran2U/releases/tag/v5.0.1)
+Every change is in the [release notes](https://github.com/d0tahmed/Quran2U/releases/tag/v5.0.2)
 and in the app under **Settings → What's new**.
 
 ---
@@ -101,7 +120,7 @@ at the top of the screen.
 
 | Tab | What you'll find there |
 |---|---|
-| **Home** | Today's prayer times and the next prayer, the Ramadan card in Ramadan, your Tajweed streak, the newest story, continue reading and continue listening, the daily ayah, the daily quiz, quick links to Duas, Tafseer, Hadith and Qibla, and Ahmed, the helper, near the top. |
+| **Home** | Today's prayer times and the next prayer, the Ramadan card in Ramadan, your Tajweed streak, the newest story, continue reading and continue listening, the daily ayah, the daily quiz, quick links to Duas, Tafseer, Hadith and Qibla, Ahmed, the helper, near the top, and the Membership button beside your profile picture. |
 | **Listen** | Every surah with your chosen reciter, tarjumah, and the full player. |
 | **Read** | The mushaf, the surah list, Tafseer, Bookmarks, Ask the Quran and Learn Tajweed. |
 | **Stories** | Stories of the Prophets and the Seerah, told and recited. |
@@ -484,8 +503,8 @@ Open Settings from your profile picture.
 - **Accounts:** Quran.com and Google sign-in, sync, and the leaderboard.
 - **Privacy and your data:** what is saved, where, and **Delete my data**.
 - **Announcements** on or off.
-- **Support Quran2U:** help keep the app free and without ads, from anywhere in
-  the world or within Pakistan, or by sharing it.
+- **Support Quran2U:** join Quran2U Membership on Patreon, help keep the app
+  free and without ads from within Pakistan, or share it.
 - **What's new:** every change, from version 1.0.0 to today.
 - **Ahmed, the helper:** ask how to use anything in the app.
 - **Report a bug:** message us on Instagram.
